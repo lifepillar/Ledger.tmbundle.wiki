@@ -23,6 +23,14 @@ To install R with MacPorts:
 
     sudo port install R
 
-After R is installed, open a session and install the ggplot2 library with
+After R is installed, open a session with:
+
+    r --vanilla
+
+and install the [ggplot2](http://ggplot2.org) library by typing
 
     install.packages("ggplot2")
+
+Then you may quit R:
+
+    q()
