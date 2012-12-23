@@ -21,8 +21,8 @@ The Ledger bundle provides integration with the powerful statistical software [R
 
 To install R with MacPorts:
 
-   sudo port install R
+    sudo port install R
 
 After R is installed, open a session and install the ggplot2 library with
 
-   install.packages("ggplot2")
+    install.packages("ggplot2")
