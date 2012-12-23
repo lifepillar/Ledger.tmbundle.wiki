@@ -34,3 +34,5 @@ and install the [ggplot2](http://ggplot2.org) library by typing
 Then you may quit R:
 
     q()
+
+The `r` executable must be accessible by TextMate. You may need to properly set the PATH environment variable in TextMate > Preferences > Variables.
