@@ -19,7 +19,7 @@ Open the Terminal and type:
     cd Avian/Bundles
     git clone git@github.com:lifepillar/Ledger.tmbundle.git
 
-Re-open TextMate.
+Re-open TextMate. To make sure that the `ledger`executable can be found, go to TextMate > Preferences > Variables and add `/usr/local/bin` to the PATH variable.
 
 ## (Optional) Installing R and ggplot2
 
