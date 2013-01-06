@@ -1,3 +1,11 @@
+## Installing Ledger
+
+The simplest way to install Ledger 3 is probably through [Homebrew](http://mxcl.github.com/homebrew/):
+
+    brew install ledger --HEAD
+
+The `--HEAD` option is required to install version 3.x.
+
 ## Getting TextMate
 
 TextMate 2 is an open-source text-editor for OS X. Pre-built binaries for OS X Lion or later can be obtained at https://github.com/textmate/textmate/downloads.
@@ -7,8 +15,8 @@ TextMate 2 is an open-source text-editor for OS X. Pre-built binaries for OS X L
 Open the Terminal and type:
 
     cd ~/Library/Application Support/
-    mkdir -p Avian/Pristine\ Copy/Bundles
-    cd Avian/Pristine\ Copy/Bundles
+    mkdir -p Avian/Bundles
+    cd Avian/Bundles
     git clone git@github.com:lifepillar/Ledger.tmbundle.git
 
 Re-open TextMate.
