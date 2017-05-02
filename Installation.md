@@ -14,7 +14,7 @@ TextMate 2 is an open-source text-editor for OS X. Pre-built binaries for OS X L
 
 Open the Terminal and type:
 
-    cd ~/Library/Application Support/
+    cd ~/Library/Application\ Support/
     mkdir -p Avian/Bundles
     cd Avian/Bundles
     git clone git@github.com:lifepillar/Ledger.tmbundle.git
